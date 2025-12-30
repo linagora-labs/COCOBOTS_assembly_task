@@ -1,0 +1,1 @@
+{"state_id": null, "objs": {"0": {"id_n": "0", "type": "screw", "x": 5.0, "y": 6.0, "rotation": 0, "color": ["yellow", "#ffa500", [255, 165, 0]], "block_matrix": [[1]]}}, "objs_grid": {"6:5": ["0"]}, "targets": {}, "targets_grid": {}, "grippers": {}, "grid_config": {"width": 7, "height": 7, "move_step": 1, "prevent_overlap": false}}

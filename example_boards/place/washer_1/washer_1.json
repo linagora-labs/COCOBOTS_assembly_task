@@ -1,0 +1,1 @@
+{"state_id": null, "objs": {"0": {"id_n": "0", "type": "washer", "x": 0.0, "y": 1.0, "rotation": 0, "color": ["blue", "#1b4ccd", [27, 76, 205]], "block_matrix": [[1]]}}, "objs_grid": {"1:0": ["0"]}, "targets": {}, "targets_grid": {}, "grippers": {}, "grid_config": {"width": 7, "height": 7, "move_step": 1, "prevent_overlap": false}}
