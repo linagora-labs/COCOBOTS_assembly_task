@@ -1,0 +1,450 @@
+Number of Boards Played: 3
+Number of Correct Boards: 1
+Session Start Timestamp: 2024-04-17T11:48:02.639543
+Session End Timestamp: 2024-04-17T12:36:45.537018
+Session Play Time: 48.71 minutes
+***********
+
+Episode-1
+Episode Play Time: 9.04 minutes
+E1  Starts
+
+[000]  	00:00	[P]	Hello there                                                                  
+[001]  	00:20	[E]	hello                                                                        
+[002]  	01:07	[E]	program me!                                                                  
+[003]  	02:26	[P]	Sure, place a red washer 1 coloumn away from the left edge                   
+[004]  	03:33	[e]	--- Editor picked up a red washer; grab('washer', 'red')                     
+[005]  	03:33	[e]	--- Editor placed a red washer at x 3, y 1; place('washer', 'red', 3, 1)     
+[06/04]	03:34	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                     
+[07/05]	03:34	[E]	+++ Editor placed a red washer at x 3, y 1; place('washer', 'red', 3, 1)     
+[008]  	04:21	[P]	sorry, also one row below the top edge                                       
+[009]  	04:52	[e]	--- Editor picked up a red washer; grab('washer', 'red')                     
+[010]  	04:52	[e]	--- Editor removed a red washer at x 3, y 1; delete('washer', 'red', 3, 1)   
+[011]  	04:56	[e]	--- Editor picked up a red washer; grab('washer', 'red')                     
+[012]  	04:56	[e]	--- Editor placed a red washer at x 1, y 1; place('washer', 'red', 1, 1)     
+[13/09]	04:57	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                     
+[14/10]	04:57	[E]	+++ Editor removed a red washer at x 3, y 1; delete('washer', 'red', 3, 1)   
+[15/11]	04:57	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                     
+[16/12]	04:57	[E]	+++ Editor placed a red washer at x 1, y 1; place('washer', 'red', 1, 1)     
+[017]  	05:01	[E]	there?                                                                       
+[018]  	05:05	[P]	great                                                                        
+[019]  	05:32	[P]	Now take a green screw and place it on top of the red washer                 
+[020]  	05:47	[e]	--- Editor picked up a green screw; grab('screw', 'green')                   
+[021]  	05:47	[e]	--- Editor placed a green screw at x 1, y 1; place('screw', 'green', 1, 1)   
+[22/20]	05:49	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                   
+[23/21]	05:49	[E]	+++ Editor placed a green screw at x 1, y 1; place('screw', 'green', 1, 1)   
+[024]  	07:09	[P]	now go two columns to the right of the red washer and place a vertical bridge
+[025]  	07:35	[E]	what color?                                                                  
+[026]  	07:51	[P]	sorry, I meant a horizontal blue bridge                                      
+[027]  	07:57	[e]	--- Editor picked up a blue hbridge; grab('hbridge', 'blue')                 
+[028]  	07:57	[e]	--- Editor placed a blue hbridge at x 1, y 4; place('hbridge', 'blue', 1, 4) 
+[29/27]	07:58	[E]	+++ Editor picked up a blue hbridge; grab('hbridge', 'blue')                 
+[30/28]	07:58	[E]	+++ Editor placed a blue hbridge at x 1, y 4; place('hbridge', 'blue', 1, 4) 
+[031]  	08:12	[E]	I think this is the same board we had before                                 
+[032]  	08:20	[e]	--- Editor picked up a green nut; grab('nut', 'green')                       
+[033]  	08:20	[e]	--- Editor placed a green nut at x 1, y 5; place('nut', 'green', 1, 5)       
+[034]  	08:20	[e]	--- Editor picked up a green nut; grab('nut', 'green')                       
+[035]  	08:20	[e]	--- Editor placed a green nut at x 1, y 5; place('nut', 'green', 1, 5)       
+[036]  	08:20	[e]	--- Editor picked up a green nut; grab('nut', 'green')                       
+[037]  	08:20	[e]	--- Editor placed a green nut at x 1, y 5; place('nut', 'green', 1, 5)       
+[038]  	08:26	[e]	--- Editor picked up a blue hbridge; grab('hbridge', 'blue')                 
+[039]  	08:26	[e]	--- Editor placed a blue hbridge at x 5, y 3; place('hbridge', 'blue', 5, 3) 
+[040]  	08:28	[e]	--- Editor picked up a green nut; grab('nut', 'green')                       
+[041]  	08:28	[e]	--- Editor placed a green nut at x 5, y 4; place('nut', 'green', 5, 4)       
+[042]  	08:30	[e]	--- Editor picked up a red washer; grab('washer', 'red')                     
+[043]  	08:30	[e]	--- Editor placed a red washer at x 5, y 3; place('washer', 'red', 5, 3)     
+[044]  	08:33	[e]	--- Editor picked up a green screw; grab('screw', 'green')                   
+[045]  	08:33	[e]	--- Editor placed a green screw at x 5, y 3; place('screw', 'green', 5, 3)   
+[46/32]	08:34	[E]	+++ Editor picked up a green nut; grab('nut', 'green')                       
+[47/33]	08:34	[E]	+++ Editor placed a green nut at x 1, y 5; place('nut', 'green', 1, 5)       
+[48/34]	08:34	[E]	+++ Editor picked up a green nut; grab('nut', 'green')                       
+[49/35]	08:34	[E]	+++ Editor placed a green nut at x 1, y 5; place('nut', 'green', 1, 5)       
+[50/36]	08:34	[E]	+++ Editor picked up a green nut; grab('nut', 'green')                       
+[51/37]	08:34	[E]	+++ Editor placed a green nut at x 1, y 5; place('nut', 'green', 1, 5)       
+[52/38]	08:34	[E]	+++ Editor picked up a blue hbridge; grab('hbridge', 'blue')                 
+[53/39]	08:34	[E]	+++ Editor placed a blue hbridge at x 5, y 3; place('hbridge', 'blue', 5, 3) 
+[54/40]	08:34	[E]	+++ Editor picked up a green nut; grab('nut', 'green')                       
+[55/41]	08:34	[E]	+++ Editor placed a green nut at x 5, y 4; place('nut', 'green', 5, 4)       
+[56/42]	08:34	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                     
+[57/43]	08:34	[E]	+++ Editor placed a red washer at x 5, y 3; place('washer', 'red', 5, 3)     
+[58/44]	08:34	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                   
+[59/45]	08:34	[E]	+++ Editor placed a green screw at x 5, y 3; place('screw', 'green', 5, 3)   
+[060]  	08:43	[E]	is that it?                                                                  
+[061]  	08:56	[P]	WOW !!
+Yes                                                                   
+[062]  	08:58	[e]	--- Editor picked up a green nut; grab('nut', 'green')                       
+[063]  	08:58	[e]	--- Editor removed a green nut at x 5, y 4; delete('nut', 'green', 5, 4)     
+[064]  	09:00	[e]	--- Editor picked up a green nut; grab('nut', 'green')                       
+[065]  	09:00	[e]	--- Editor placed a green nut at x 5, y 4; place('nut', 'green', 5, 4)       
+[66/62]	09:02	[E]	+++ Editor picked up a green nut; grab('nut', 'green')                       
+[67/63]	09:02	[E]	+++ Editor removed a green nut at x 5, y 4; delete('nut', 'green', 5, 4)     
+[68/64]	09:02	[E]	+++ Editor picked up a green nut; grab('nut', 'green')                       
+[69/65]	09:02	[E]	+++ Editor placed a green nut at x 5, y 4; place('nut', 'green', 5, 4)       
+E1  EndsEpisode-2
+Episode Play Time: 11.29 minutes
+E2  Starts
+
+[000]    	00:00	[E]	alrighty                                                                                                   
+[001]    	00:01	[E]	hit me                                                                                                     
+[002]    	01:19	[P]	take a horizontal bridge and place it two rows from the top and 1 column from the left of the working board
+[003]    	01:41	[E]	color?                                                                                                     
+[004]    	01:52	[P]	sorry, take the red one                                                                                    
+[005]    	02:04	[e]	--- Editor picked up a red washer; grab('washer', 'red')                                                   
+[006]    	02:04	[e]	--- Editor removed a red washer at x 1, y 1; delete('washer', 'red', 1, 1)                                 
+[007]    	02:04	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[008]    	02:04	[e]	--- Editor removed a green screw at x 1, y 1; delete('screw', 'green', 1, 1)                               
+[009]    	02:04	[e]	--- Editor picked up a red washer; grab('washer', 'red')                                                   
+[010]    	02:04	[e]	--- Editor removed a red washer at x 1, y 4; delete('washer', 'red', 1, 4)                                 
+[011]    	02:04	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[012]    	02:04	[e]	--- Editor removed a green screw at x 1, y 4; delete('screw', 'green', 1, 4)                               
+[013]    	02:04	[e]	--- Editor picked up a red washer; grab('washer', 'red')                                                   
+[014]    	02:04	[e]	--- Editor removed a red washer at x 1, y 5; delete('washer', 'red', 1, 5)                                 
+[015]    	02:04	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[016]    	02:04	[e]	--- Editor removed a green screw at x 1, y 5; delete('screw', 'green', 1, 5)                               
+[017]    	02:04	[e]	--- Editor picked up a red washer; grab('washer', 'red')                                                   
+[018]    	02:04	[e]	--- Editor removed a red washer at x 5, y 3; delete('washer', 'red', 5, 3)                                 
+[019]    	02:04	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[020]    	02:04	[e]	--- Editor removed a green screw at x 5, y 3; delete('screw', 'green', 5, 3)                               
+[021]    	02:04	[e]	--- Editor picked up a red washer; grab('washer', 'red')                                                   
+[022]    	02:04	[e]	--- Editor removed a red washer at x 5, y 3; delete('washer', 'red', 5, 3)                                 
+[023]    	02:04	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[024]    	02:04	[e]	--- Editor removed a green screw at x 5, y 3; delete('screw', 'green', 5, 3)                               
+[025]    	02:04	[e]	--- Editor picked up a red washer; grab('washer', 'red')                                                   
+[026]    	02:04	[e]	--- Editor removed a red washer at x 5, y 3; delete('washer', 'red', 5, 3)                                 
+[027]    	02:04	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[028]    	02:04	[e]	--- Editor removed a green screw at x 5, y 3; delete('screw', 'green', 5, 3)                               
+[029]    	02:04	[e]	--- Editor picked up a red washer; grab('washer', 'red')                                                   
+[030]    	02:04	[e]	--- Editor removed a red washer at x 5, y 4; delete('washer', 'red', 5, 4)                                 
+[031]    	02:04	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[032]    	02:04	[e]	--- Editor removed a green screw at x 5, y 4; delete('screw', 'green', 5, 4)                               
+[033]    	02:04	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                                 
+[034]    	02:04	[e]	--- Editor placed a red hbridge at x 2, y 2; place('hbridge', 'red', 2, 2)                                 
+[035]    	02:07	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                                 
+[036]    	02:07	[e]	--- Editor removed a red hbridge at x 2, y 2; delete('hbridge', 'red', 2, 2)                               
+[037]    	02:11	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                                 
+[038]    	02:11	[e]	--- Editor placed a red hbridge at x 2, y 1; place('hbridge', 'red', 2, 1)                                 
+[39/05]  	02:15	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                                                   
+[40/06]  	02:15	[E]	+++ Editor removed a red washer at x 1, y 1; delete('washer', 'red', 1, 1)                                 
+[41/07]  	02:15	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[42/08]  	02:15	[E]	+++ Editor removed a green screw at x 1, y 1; delete('screw', 'green', 1, 1)                               
+[43/09]  	02:15	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                                                   
+[44/10]  	02:15	[E]	+++ Editor removed a red washer at x 1, y 4; delete('washer', 'red', 1, 4)                                 
+[45/11]  	02:15	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[46/12]  	02:15	[E]	+++ Editor removed a green screw at x 1, y 4; delete('screw', 'green', 1, 4)                               
+[47/13]  	02:15	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                                                   
+[48/14]  	02:15	[E]	+++ Editor removed a red washer at x 1, y 5; delete('washer', 'red', 1, 5)                                 
+[49/15]  	02:15	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[50/16]  	02:15	[E]	+++ Editor removed a green screw at x 1, y 5; delete('screw', 'green', 1, 5)                               
+[51/17]  	02:15	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                                                   
+[52/18]  	02:15	[E]	+++ Editor removed a red washer at x 5, y 3; delete('washer', 'red', 5, 3)                                 
+[53/19]  	02:15	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[54/20]  	02:15	[E]	+++ Editor removed a green screw at x 5, y 3; delete('screw', 'green', 5, 3)                               
+[55/21]  	02:15	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                                                   
+[56/22]  	02:15	[E]	+++ Editor removed a red washer at x 5, y 3; delete('washer', 'red', 5, 3)                                 
+[57/23]  	02:15	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[58/24]  	02:15	[E]	+++ Editor removed a green screw at x 5, y 3; delete('screw', 'green', 5, 3)                               
+[59/25]  	02:15	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                                                   
+[60/26]  	02:15	[E]	+++ Editor removed a red washer at x 5, y 3; delete('washer', 'red', 5, 3)                                 
+[61/27]  	02:15	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[62/28]  	02:15	[E]	+++ Editor removed a green screw at x 5, y 3; delete('screw', 'green', 5, 3)                               
+[63/29]  	02:15	[E]	+++ Editor picked up a red washer; grab('washer', 'red')                                                   
+[64/30]  	02:15	[E]	+++ Editor removed a red washer at x 5, y 4; delete('washer', 'red', 5, 4)                                 
+[65/31]  	02:15	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[66/32]  	02:15	[E]	+++ Editor removed a green screw at x 5, y 4; delete('screw', 'green', 5, 4)                               
+[67/33]  	02:15	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                                 
+[68/34]  	02:15	[E]	+++ Editor placed a red hbridge at x 2, y 2; place('hbridge', 'red', 2, 2)                                 
+[69/35]  	02:15	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                                 
+[70/36]  	02:15	[E]	+++ Editor removed a red hbridge at x 2, y 2; delete('hbridge', 'red', 2, 2)                               
+[71/37]  	02:15	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                                 
+[72/38]  	02:15	[E]	+++ Editor placed a red hbridge at x 2, y 1; place('hbridge', 'red', 2, 1)                                 
+[073]    	02:23	[P]	good                                                                                                       
+[074]    	02:48	[P]	now place a similar yellow bridge to the right of the red one                                              
+[075]    	02:52	[P]	they should touch                                                                                          
+[076]    	03:04	[e]	--- Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                           
+[077]    	03:04	[e]	--- Editor placed a yellow hbridge at x 2, y 3; place('hbridge', 'yellow', 2, 3)                           
+[78/76]  	03:04	[E]	+++ Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                           
+[79/77]  	03:04	[E]	+++ Editor placed a yellow hbridge at x 2, y 3; place('hbridge', 'yellow', 2, 3)                           
+[080]    	03:43	[P]	now place a green washer on the left half of the red bridge                                                
+[081]    	03:55	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                               
+[082]    	03:55	[e]	--- Editor placed a green washer at x 2, y 1; place('washer', 'green', 2, 1)                               
+[83/81]  	03:56	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                               
+[84/82]  	03:56	[E]	+++ Editor placed a green washer at x 2, y 1; place('washer', 'green', 2, 1)                               
+[085]    	04:19	[P]	ok, now place a blue screw on top of the washer                                                            
+[086]    	04:59	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                                   
+[087]    	04:59	[e]	--- Editor placed a blue screw at x 2, y 1; place('screw', 'blue', 2, 1)                                   
+[88/86]  	05:00	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                                   
+[89/87]  	05:00	[E]	+++ Editor placed a blue screw at x 2, y 1; place('screw', 'blue', 2, 1)                                   
+[090]    	05:25	[P]	now place a green nut beside the washer                                                                    
+[091]    	05:38	[e]	--- Editor picked up a green nut; grab('nut', 'green')                                                     
+[092]    	05:38	[e]	--- Editor placed a green nut at x 2, y 2; place('nut', 'green', 2, 2)                                     
+[93/91]  	05:40	[E]	+++ Editor picked up a green nut; grab('nut', 'green')                                                     
+[94/92]  	05:40	[E]	+++ Editor placed a green nut at x 2, y 2; place('nut', 'green', 2, 2)                                     
+[095]    	06:07	[P]	place a blue nut beside the green one                                                                      
+[096]    	06:14	[e]	--- Editor picked up a blue nut; grab('nut', 'blue')                                                       
+[097]    	06:14	[e]	--- Editor placed a blue nut at x 2, y 3; place('nut', 'blue', 2, 3)                                       
+[98/96]  	06:16	[E]	+++ Editor picked up a blue nut; grab('nut', 'blue')                                                       
+[99/97]  	06:16	[E]	+++ Editor placed a blue nut at x 2, y 3; place('nut', 'blue', 2, 3)                                       
+[100]    	06:27	[P]	place another blue one beside it                                                                           
+[101]    	07:29	[e]	--- Editor picked up a blue nut; grab('nut', 'blue')                                                       
+[102]    	07:29	[e]	--- Editor placed a blue nut at x 2, y 4; place('nut', 'blue', 2, 4)                                       
+[103/101]	07:30	[E]	+++ Editor picked up a blue nut; grab('nut', 'blue')                                                       
+[104/102]	07:30	[E]	+++ Editor placed a blue nut at x 2, y 4; place('nut', 'blue', 2, 4)                                       
+[105]    	07:38	[E]	like this?                                                                                                 
+[106]    	07:42	[P]	Cool                                                                                                       
+[107]    	08:42	[P]	Now go two blocks from the first blue nut and place a yellow horizontal bridge                             
+[108]    	09:00	[P]	two blocks bellow from the first blue nut                                                                  
+[109]    	09:03	[e]	--- Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                           
+[110]    	09:03	[e]	--- Editor placed a yellow hbridge at x 4, y 3; place('hbridge', 'yellow', 4, 3)                           
+[111/109]	09:04	[E]	+++ Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                           
+[112/110]	09:04	[E]	+++ Editor placed a yellow hbridge at x 4, y 3; place('hbridge', 'yellow', 4, 3)                           
+[113]    	09:50	[P]	No, one more block below                                                                                   
+[114]    	09:57	[e]	--- Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                           
+[115]    	09:57	[e]	--- Editor removed a yellow hbridge at x 4, y 3; delete('hbridge', 'yellow', 4, 3)                         
+[116]    	09:59	[e]	--- Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                           
+[117]    	09:59	[e]	--- Editor placed a yellow hbridge at x 5, y 3; place('hbridge', 'yellow', 5, 3)                           
+[118/114]	10:00	[E]	+++ Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                           
+[119/115]	10:00	[E]	+++ Editor removed a yellow hbridge at x 4, y 3; delete('hbridge', 'yellow', 4, 3)                         
+[120/116]	10:00	[E]	+++ Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                           
+[121/117]	10:00	[E]	+++ Editor placed a yellow hbridge at x 5, y 3; place('hbridge', 'yellow', 5, 3)                           
+[122]    	10:02	[E]	sorry                                                                                                      
+[123]    	10:06	[P]	no problem                                                                                                 
+[124]    	10:08	[P]	yes                                                                                                        
+[125]    	10:10	[P]	like this                                                                                                  
+[126]    	10:52	[P]	Now place two green screws on this yellow bridge                                                           
+[127]    	11:12	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[128]    	11:12	[e]	--- Editor placed a green screw at x 5, y 3; place('screw', 'green', 5, 3)                                 
+[129]    	11:16	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                                 
+[130]    	11:16	[e]	--- Editor placed a green screw at x 5, y 4; place('screw', 'green', 5, 4)                                 
+[131/127]	11:17	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[132/128]	11:17	[E]	+++ Editor placed a green screw at x 5, y 3; place('screw', 'green', 5, 3)                                 
+[133/129]	11:17	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                                 
+[134/130]	11:17	[E]	+++ Editor placed a green screw at x 5, y 4; place('screw', 'green', 5, 4)                                 
+E2  EndsEpisode-3
+Episode Play Time: 21.72 minutes
+E3  Starts
+
+[000]    	00:00	[P]	Ok,final one                                                                                    
+[001]    	00:03	[P]	are you there ?                                                                                 
+[002]    	00:13	[E]	yes                                                                                             
+[003]    	00:20	[P]	good !!                                                                                         
+[004]    	00:23	[E]	:)                                                                                              
+[005]    	00:33	[E]	ready for instruction!                                                                          
+[006]    	01:42	[P]	now, place a red horizontal bridge three rows down from the top, it should touch the left border
+[007]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[008]    	01:57	[e]	--- Editor removed a red hbridge at x 2, y 1; delete('hbridge', 'red', 2, 1)                    
+[009]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[010]    	01:57	[e]	--- Editor removed a green washer at x 2, y 1; delete('washer', 'green', 2, 1)                  
+[011]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[012]    	01:57	[e]	--- Editor removed a blue screw at x 2, y 1; delete('screw', 'blue', 2, 1)                      
+[013]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[014]    	01:57	[e]	--- Editor removed a red hbridge at x 2, y 1; delete('hbridge', 'red', 2, 1)                    
+[015]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[016]    	01:57	[e]	--- Editor removed a green washer at x 2, y 1; delete('washer', 'green', 2, 1)                  
+[017]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[018]    	01:57	[e]	--- Editor removed a blue screw at x 2, y 1; delete('screw', 'blue', 2, 1)                      
+[019]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[020]    	01:57	[e]	--- Editor removed a red hbridge at x 2, y 2; delete('hbridge', 'red', 2, 2)                    
+[021]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[022]    	01:57	[e]	--- Editor removed a green washer at x 2, y 2; delete('washer', 'green', 2, 2)                  
+[023]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[024]    	01:57	[e]	--- Editor removed a blue screw at x 2, y 2; delete('screw', 'blue', 2, 2)                      
+[025]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[026]    	01:57	[e]	--- Editor removed a red hbridge at x 2, y 3; delete('hbridge', 'red', 2, 3)                    
+[027]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[028]    	01:57	[e]	--- Editor removed a green washer at x 2, y 3; delete('washer', 'green', 2, 3)                  
+[029]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[030]    	01:57	[e]	--- Editor removed a blue screw at x 2, y 3; delete('screw', 'blue', 2, 3)                      
+[031]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[032]    	01:57	[e]	--- Editor removed a red hbridge at x 2, y 3; delete('hbridge', 'red', 2, 3)                    
+[033]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[034]    	01:57	[e]	--- Editor removed a green washer at x 2, y 3; delete('washer', 'green', 2, 3)                  
+[035]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[036]    	01:57	[e]	--- Editor removed a blue screw at x 2, y 3; delete('screw', 'blue', 2, 3)                      
+[037]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[038]    	01:57	[e]	--- Editor removed a red hbridge at x 2, y 4; delete('hbridge', 'red', 2, 4)                    
+[039]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[040]    	01:57	[e]	--- Editor removed a green washer at x 2, y 4; delete('washer', 'green', 2, 4)                  
+[041]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[042]    	01:57	[e]	--- Editor removed a blue screw at x 2, y 4; delete('screw', 'blue', 2, 4)                      
+[043]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[044]    	01:57	[e]	--- Editor removed a red hbridge at x 5, y 3; delete('hbridge', 'red', 5, 3)                    
+[045]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[046]    	01:57	[e]	--- Editor removed a green washer at x 5, y 3; delete('washer', 'green', 5, 3)                  
+[047]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[048]    	01:57	[e]	--- Editor removed a blue screw at x 5, y 3; delete('screw', 'blue', 5, 3)                      
+[049]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[050]    	01:57	[e]	--- Editor removed a red hbridge at x 5, y 3; delete('hbridge', 'red', 5, 3)                    
+[051]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[052]    	01:57	[e]	--- Editor removed a green washer at x 5, y 3; delete('washer', 'green', 5, 3)                  
+[053]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[054]    	01:57	[e]	--- Editor removed a blue screw at x 5, y 3; delete('screw', 'blue', 5, 3)                      
+[055]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[056]    	01:57	[e]	--- Editor removed a red hbridge at x 5, y 4; delete('hbridge', 'red', 5, 4)                    
+[057]    	01:57	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[058]    	01:57	[e]	--- Editor removed a green washer at x 5, y 4; delete('washer', 'green', 5, 4)                  
+[059]    	01:57	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[060]    	01:57	[e]	--- Editor removed a blue screw at x 5, y 4; delete('screw', 'blue', 5, 4)                      
+[061]    	01:57	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[062]    	01:57	[e]	--- Editor placed a red hbridge at x 3, y 0; place('hbridge', 'red', 3, 0)                      
+[63/07]  	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[64/08]  	01:58	[E]	+++ Editor removed a red hbridge at x 2, y 1; delete('hbridge', 'red', 2, 1)                    
+[65/09]  	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[66/10]  	01:58	[E]	+++ Editor removed a green washer at x 2, y 1; delete('washer', 'green', 2, 1)                  
+[67/11]  	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[68/12]  	01:58	[E]	+++ Editor removed a blue screw at x 2, y 1; delete('screw', 'blue', 2, 1)                      
+[69/13]  	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[70/14]  	01:58	[E]	+++ Editor removed a red hbridge at x 2, y 1; delete('hbridge', 'red', 2, 1)                    
+[71/15]  	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[72/16]  	01:58	[E]	+++ Editor removed a green washer at x 2, y 1; delete('washer', 'green', 2, 1)                  
+[73/17]  	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[74/18]  	01:58	[E]	+++ Editor removed a blue screw at x 2, y 1; delete('screw', 'blue', 2, 1)                      
+[75/19]  	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[76/20]  	01:58	[E]	+++ Editor removed a red hbridge at x 2, y 2; delete('hbridge', 'red', 2, 2)                    
+[77/21]  	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[78/22]  	01:58	[E]	+++ Editor removed a green washer at x 2, y 2; delete('washer', 'green', 2, 2)                  
+[79/23]  	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[80/24]  	01:58	[E]	+++ Editor removed a blue screw at x 2, y 2; delete('screw', 'blue', 2, 2)                      
+[81/25]  	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[82/26]  	01:58	[E]	+++ Editor removed a red hbridge at x 2, y 3; delete('hbridge', 'red', 2, 3)                    
+[83/27]  	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[84/28]  	01:58	[E]	+++ Editor removed a green washer at x 2, y 3; delete('washer', 'green', 2, 3)                  
+[85/29]  	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[86/30]  	01:58	[E]	+++ Editor removed a blue screw at x 2, y 3; delete('screw', 'blue', 2, 3)                      
+[87/31]  	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[88/32]  	01:58	[E]	+++ Editor removed a red hbridge at x 2, y 3; delete('hbridge', 'red', 2, 3)                    
+[89/33]  	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[90/34]  	01:58	[E]	+++ Editor removed a green washer at x 2, y 3; delete('washer', 'green', 2, 3)                  
+[91/35]  	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[92/36]  	01:58	[E]	+++ Editor removed a blue screw at x 2, y 3; delete('screw', 'blue', 2, 3)                      
+[93/37]  	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[94/38]  	01:58	[E]	+++ Editor removed a red hbridge at x 2, y 4; delete('hbridge', 'red', 2, 4)                    
+[95/39]  	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[96/40]  	01:58	[E]	+++ Editor removed a green washer at x 2, y 4; delete('washer', 'green', 2, 4)                  
+[97/41]  	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[98/42]  	01:58	[E]	+++ Editor removed a blue screw at x 2, y 4; delete('screw', 'blue', 2, 4)                      
+[99/43]  	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[100/44] 	01:58	[E]	+++ Editor removed a red hbridge at x 5, y 3; delete('hbridge', 'red', 5, 3)                    
+[101/45] 	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[102/46] 	01:58	[E]	+++ Editor removed a green washer at x 5, y 3; delete('washer', 'green', 5, 3)                  
+[103/47] 	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[104/48] 	01:58	[E]	+++ Editor removed a blue screw at x 5, y 3; delete('screw', 'blue', 5, 3)                      
+[105/49] 	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[106/50] 	01:58	[E]	+++ Editor removed a red hbridge at x 5, y 3; delete('hbridge', 'red', 5, 3)                    
+[107/51] 	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[108/52] 	01:58	[E]	+++ Editor removed a green washer at x 5, y 3; delete('washer', 'green', 5, 3)                  
+[109/53] 	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[110/54] 	01:58	[E]	+++ Editor removed a blue screw at x 5, y 3; delete('screw', 'blue', 5, 3)                      
+[111/55] 	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[112/56] 	01:58	[E]	+++ Editor removed a red hbridge at x 5, y 4; delete('hbridge', 'red', 5, 4)                    
+[113/57] 	01:58	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[114/58] 	01:58	[E]	+++ Editor removed a green washer at x 5, y 4; delete('washer', 'green', 5, 4)                  
+[115/59] 	01:58	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[116/60] 	01:58	[E]	+++ Editor removed a blue screw at x 5, y 4; delete('screw', 'blue', 5, 4)                      
+[117/61] 	01:58	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[118/62] 	01:58	[E]	+++ Editor placed a red hbridge at x 3, y 0; place('hbridge', 'red', 3, 0)                      
+[119]    	02:39	[P]	place a blue horizontal bridge on the right half of the red one                                 
+[120]    	03:03	[E]	I can't do that                                                                                 
+[121]    	03:16	[E]	it would be a bridge over two different levels                                                  
+[122]    	04:20	[P]	you mean this is an illegal move ?                                                              
+[123]    	04:25	[E]	yes                                                                                             
+[124]    	04:44	[E]	I need both parts of a bridge to rest on something that is the same height                      
+[125]    	08:07	[P]	Ok, first put another horizontal red bridge beside it                                           
+[126]    	08:12	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[127]    	08:12	[e]	--- Editor placed a red hbridge at x 3, y 2; place('hbridge', 'red', 3, 2)                      
+[128/126]	08:13	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[129/127]	08:13	[E]	+++ Editor placed a red hbridge at x 3, y 2; place('hbridge', 'red', 3, 2)                      
+[130]    	08:40	[P]	good now place a horizontal blue bridge on top of the second red bridge                         
+[131]    	09:07	[e]	--- Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[132]    	09:07	[e]	--- Editor placed a blue hbridge at x 3, y 2; place('hbridge', 'blue', 3, 2)                    
+[133/131]	09:12	[E]	+++ Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[134/132]	09:12	[E]	+++ Editor placed a blue hbridge at x 3, y 2; place('hbridge', 'blue', 3, 2)                    
+[135]    	09:53	[P]	Can you shift the blue bridge one block to the left ?                                           
+[136]    	09:59	[e]	--- Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[137]    	09:59	[e]	--- Editor removed a blue hbridge at x 3, y 2; delete('hbridge', 'blue', 3, 2)                  
+[138]    	09:59	[e]	--- Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[139]    	09:59	[e]	--- Editor removed a blue hbridge at x 3, y 3; delete('hbridge', 'blue', 3, 3)                  
+[140]    	10:02	[e]	--- Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[141]    	10:02	[e]	--- Editor placed a blue hbridge at x 3, y 1; place('hbridge', 'blue', 3, 1)                    
+[142/136]	10:03	[E]	+++ Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[143/137]	10:03	[E]	+++ Editor removed a blue hbridge at x 3, y 2; delete('hbridge', 'blue', 3, 2)                  
+[144/138]	10:03	[E]	+++ Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[145/139]	10:03	[E]	+++ Editor removed a blue hbridge at x 3, y 3; delete('hbridge', 'blue', 3, 3)                  
+[146/140]	10:03	[E]	+++ Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[147/141]	10:03	[E]	+++ Editor placed a blue hbridge at x 3, y 1; place('hbridge', 'blue', 3, 1)                    
+[148]    	10:12	[P]	Yes !!                                                                                          
+[149]    	10:15	[P]	Great                                                                                           
+[150]    	10:48	[P]	place another red horizontal bridge to the right of the last red one                            
+[151]    	11:00	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[152]    	11:00	[e]	--- Editor placed a red hbridge at x 3, y 4; place('hbridge', 'red', 3, 4)                      
+[153/151]	11:01	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[154/152]	11:01	[E]	+++ Editor placed a red hbridge at x 3, y 4; place('hbridge', 'red', 3, 4)                      
+[155]    	11:08	[P]	another one                                                                                     
+[156]    	11:26	[P]	to the right                                                                                    
+[157]    	11:55	[e]	--- Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[158]    	11:55	[e]	--- Editor placed a red hbridge at x 3, y 6; place('hbridge', 'red', 3, 6)                      
+[159/157]	11:56	[E]	+++ Editor picked up a red hbridge; grab('hbridge', 'red')                                      
+[160/158]	11:56	[E]	+++ Editor placed a red hbridge at x 3, y 6; place('hbridge', 'red', 3, 6)                      
+[161]    	12:27	[P]	ok now place a yellow horizontal bridge to the right of the blue bridge                         
+[162]    	12:46	[e]	--- Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                
+[163]    	12:46	[e]	--- Editor placed a yellow hbridge at x 3, y 3; place('hbridge', 'yellow', 3, 3)                
+[164/162]	12:46	[E]	+++ Editor picked up a yellow hbridge; grab('hbridge', 'yellow')                                
+[165/163]	12:46	[E]	+++ Editor placed a yellow hbridge at x 3, y 3; place('hbridge', 'yellow', 3, 3)                
+[166]    	13:09	[P]	place another horizontal blue bridge to the right of the yellow bridge                          
+[167]    	13:36	[e]	--- Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[168]    	13:36	[e]	--- Editor placed a blue hbridge at x 3, y 5; place('hbridge', 'blue', 3, 5)                    
+[169/167]	13:37	[E]	+++ Editor picked up a blue hbridge; grab('hbridge', 'blue')                                    
+[170/168]	13:37	[E]	+++ Editor placed a blue hbridge at x 3, y 5; place('hbridge', 'blue', 3, 5)                    
+[171]    	13:48	[P]	good..we have the base of the structure                                                         
+[172]    	13:50	[P]	now                                                                                             
+[173]    	14:37	[P]	place a green washer on the left side of the first red bridge                                   
+[174]    	15:49	[e]	--- Editor picked up a green washer; grab('washer', 'green')                                    
+[175]    	15:49	[e]	--- Editor placed a green washer at x 3, y 0; place('washer', 'green', 3, 0)                    
+[176/174]	15:50	[E]	+++ Editor picked up a green washer; grab('washer', 'green')                                    
+[177/175]	15:50	[E]	+++ Editor placed a green washer at x 3, y 0; place('washer', 'green', 3, 0)                    
+[178]    	16:23	[P]	good now place a blue screw on top of the green washer                                          
+[179]    	16:48	[e]	--- Editor picked up a blue screw; grab('screw', 'blue')                                        
+[180]    	16:48	[e]	--- Editor placed a blue screw at x 3, y 0; place('screw', 'blue', 3, 0)                        
+[181/179]	16:49	[E]	+++ Editor picked up a blue screw; grab('screw', 'blue')                                        
+[182/180]	16:49	[E]	+++ Editor placed a blue screw at x 3, y 0; place('screw', 'blue', 3, 0)                        
+[183]    	17:13	[P]	place a yellow screw to the right of the green washer                                           
+[184]    	18:13	[e]	--- Editor picked up a yellow screw; grab('screw', 'yellow')                                    
+[185]    	18:13	[e]	--- Editor placed a yellow screw at x 3, y 1; place('screw', 'yellow', 3, 1)                    
+[186/184]	18:14	[E]	+++ Editor picked up a yellow screw; grab('screw', 'yellow')                                    
+[187/185]	18:14	[E]	+++ Editor placed a yellow screw at x 3, y 1; place('screw', 'yellow', 3, 1)                    
+[188]    	18:42	[P]	place another yellow screw to the right                                                         
+[189]    	18:58	[e]	--- Editor picked up a yellow screw; grab('screw', 'yellow')                                    
+[190]    	18:58	[e]	--- Editor placed a yellow screw at x 3, y 2; place('screw', 'yellow', 3, 2)                    
+[191/189]	18:59	[E]	+++ Editor picked up a yellow screw; grab('screw', 'yellow')                                    
+[192/190]	18:59	[E]	+++ Editor placed a yellow screw at x 3, y 2; place('screw', 'yellow', 3, 2)                    
+[193]    	19:21	[P]	ok, now place two green screws as you did with the last two yellow ones                         
+[194]    	19:41	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                      
+[195]    	19:41	[e]	--- Editor placed a green screw at x 3, y 3; place('screw', 'green', 3, 3)                      
+[196]    	19:43	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                      
+[197]    	19:43	[e]	--- Editor placed a green screw at x 3, y 4; place('screw', 'green', 3, 4)                      
+[198/194]	19:43	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                      
+[199/195]	19:43	[E]	+++ Editor placed a green screw at x 3, y 3; place('screw', 'green', 3, 3)                      
+[200/196]	19:43	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                      
+[201/197]	19:43	[E]	+++ Editor placed a green screw at x 3, y 4; place('screw', 'green', 3, 4)                      
+[202]    	19:46	[E]	like that?                                                                                      
+[203]    	20:13	[P]	Yes, now do one more time with two yellow screws                                                
+[204]    	20:18	[P]	again                                                                                           
+[205]    	20:30	[e]	--- Editor picked up a yellow screw; grab('screw', 'yellow')                                    
+[206]    	20:30	[e]	--- Editor placed a yellow screw at x 3, y 5; place('screw', 'yellow', 3, 5)                    
+[207]    	20:33	[e]	--- Editor picked up a yellow screw; grab('screw', 'yellow')                                    
+[208]    	20:33	[e]	--- Editor placed a yellow screw at x 3, y 6; place('screw', 'yellow', 3, 6)                    
+[209/205]	20:34	[E]	+++ Editor picked up a yellow screw; grab('screw', 'yellow')                                    
+[210/206]	20:34	[E]	+++ Editor placed a yellow screw at x 3, y 5; place('screw', 'yellow', 3, 5)                    
+[211/207]	20:34	[E]	+++ Editor picked up a yellow screw; grab('screw', 'yellow')                                    
+[212/208]	20:34	[E]	+++ Editor placed a yellow screw at x 3, y 6; place('screw', 'yellow', 3, 6)                    
+[213]    	20:41	[P]	good..we are almost there                                                                       
+[214]    	21:12	[P]	now place a blue washer to the right of the last yellow screw                                   
+[215]    	21:20	[e]	--- Editor picked up a blue washer; grab('washer', 'blue')                                      
+[216]    	21:20	[e]	--- Editor placed a blue washer at x 3, y 7; place('washer', 'blue', 3, 7)                      
+[217/215]	21:22	[E]	+++ Editor picked up a blue washer; grab('washer', 'blue')                                      
+[218/216]	21:22	[E]	+++ Editor placed a blue washer at x 3, y 7; place('washer', 'blue', 3, 7)                      
+[219]    	21:32	[P]	place a green screw on top of it                                                                
+[220]    	21:42	[e]	--- Editor picked up a green screw; grab('screw', 'green')                                      
+[221]    	21:42	[e]	--- Editor placed a green screw at x 3, y 7; place('screw', 'green', 3, 7)                      
+[222/220]	21:43	[E]	+++ Editor picked up a green screw; grab('screw', 'green')                                      
+[223/221]	21:43	[E]	+++ Editor placed a green screw at x 3, y 7; place('screw', 'green', 3, 7)                      
+E3  Ends
